@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="LexerTests.runsettings" />
+  </Folder>
+  <Project Path="LexerCore/LexerCore.vcxproj" Id="c0a74fbd-34fa-49b9-942e-955adbff6fbf" />
+  <Project Path="LexerTests/LexerTests.vcxproj" />
+</Solution>

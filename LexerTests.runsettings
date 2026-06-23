@@ -1,0 +1,17 @@
+<RunSettings>
+ 
+  <!-- Загальні налаштування запуску -->
+  <RunConfiguration>
+    <ResultsDirectory>.\TestResults</ResultsDirectory>
+    <MaxCpuCount>1</MaxCpuCount>
+  </RunConfiguration>
+ 
+  <!-- Збір покриття коду (Test -> Analyze Code Coverage) -->
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="Code Coverage" uri="datacollector://Microsoft/CodeCoverage/2.0" />
+    </DataCollectors>
+  </DataCollectionRunSettings>
+ 
+</RunSettings>
+ 
